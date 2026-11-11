@@ -1,20 +1,37 @@
+# DSAlgo
 
-# DSalgo
+## Languages
 
-Repo for various problems of data structures  & algorithms topic wise 
-
+- Java
+- C++
 
 ## Topics
 
-1) [Recursion](https://github.com/sumit-kamble/DSalgo/tree/main/recursion)
-2) [Backtracking](https://github.com/sumit-kamble/DSalgo/tree/main/BackTracking)
-3) [Dynamic Programming](https://github.com/sumit-kamble/DSalgo/tree/main/DP)
-4) [Graph](https://github.com/sumit-kamble/DSalgo/tree/main/Graph)
-5) [Trees](https://github.com/sumit-kamble/DSalgo/tree/main/Trees)
-6) [Binary Search](https://github.com/sumit-kamble/DSalgo/tree/main/binarySearch) 
-7) [Linked List](https://github.com/sumit-kamble/DSalgo/tree/main/LinkedList)
-8) [Strings](https://github.com/sumit-kamble/DSalgo/tree/main/string)
-9) [Sliding Window](https://github.com/sumit-kamble/DSalgo/tree/main/slidingwindow)
-10) [Matrix](https://github.com/sumit-kamble/DSalgo/tree/main/Matrix)
+| Topic                    |
+| ------------------------ |
+| Arrays & Hashing         |
+| Two Pointers             |
+| Sliding Window           |
+| Linked List              |
+| Stack & Queue            |
+| Binary Search            |
+| Recursion & Backtracking |
+| Trees & BST              |
+| Heap & Priority Queue    |
+| Graphs                   |
+| Greedy                   |
+| Dynamic Programming      |
+| Trie                     |
+| Bit Manipulation         |
 
+## Problem-Solving Methodology
 
+1. Understand requirements and constraints.
+2. Identify brute-force approach.
+3. Find bottlenecks.
+4. Derive optimal approach.
+5. Implement in Java and C++.
+6. Dry run with examples.
+7. Test edge cases.
+8. Analyze complexity.
+9. Practice interview follow-ups.
